@@ -19,7 +19,7 @@ public class dowhilemenu {
             System.out.println("Bienvenido, elige una opcion");
             System.out.println("1 - Calcular el area de un cuadrado");
             System.out.println("2 - Calcular el area de un triangulo");
-            System.out.println("3 - Calcular el area de un ciculo");
+            System.out.println("3 - Calcular el area de un circulo");
             System.out.println(" ");
             
             menu = sc.nextInt();
@@ -27,7 +27,7 @@ public class dowhilemenu {
             switch (menu) {
                 case 1:
                     System.out.println("Ingresa el lado del cuadrado");
-                    lado = sc.nextInt();
+                    lado = sc.nextDouble();
                     area = lado * lado;
                     System.out.println("El area del cuadrado es: " + area);
                     System.out.println(" ");
