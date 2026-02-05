@@ -4,18 +4,22 @@ public class dowhilemenu {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        char respuesta = 's';
-        double area;
-        double base;
-        double altura;
-        double lado;
+        char respuesta = 'n';
+        double area = 0;
+        double base = 0;
+        double altura = 0;
+        double lado = 0;
         final double PI = 3.14;
-        double radio;
+        double radio = 0;
 
 
         do { 
             int menu;
             System.out.println("Bienvenido, elige una opcion");
+            System.out.println("1 - Calcular el area de un cuadrado");
+            System.out.println("2 - Calcular el area de un triangulo");
+            System.out.println("3 - Calcular el area de un ciculo");
+            
             menu = sc.nextInt();
 
             switch (menu) {
@@ -37,12 +41,14 @@ public class dowhilemenu {
                     System.out.println("Ingresa el radio del circulo");
                     radio = sc.nextDouble();
                     area = PI* (radio*radio);
-
+                    System.out.println("El area del circulo es: " + area);
+                    break;
                     default:
+                        System.out.println("Opcion no valida, intenta otra opcion :(" );
                     break;
             }
 
-
+System.out.println("Para finalizar con el programa, escribe la letra s ");
 respuesta = sc.next().charAt(0);
         } while (respuesta != 's');
 
